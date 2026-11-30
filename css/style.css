@@ -5,8 +5,8 @@
   --line: #e5e7eb;
   --bg: #ffffff;
   --soft: #f7f7f5;
-  --serif: "Playfair Display", Georgia, serif;
-  --sans: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  --serif: "Playfair Display", "Noto Serif SC", "Songti SC", "SimSun", Georgia, serif;
+  --sans: "Inter", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -43,7 +43,21 @@ a:hover { color: var(--red); }
   align-items: center;
   padding: 0.55rem 0;
 }
+.topbar-links { display: flex; align-items: center; }
 .topbar-links a { margin-left: 1.25rem; }
+.lang-toggle {
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1;
+  padding: 0.3rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--ink);
+  cursor: pointer;
+}
+.lang-toggle:hover { border-color: var(--ink); color: var(--red); }
 
 /* Masthead */
 .masthead {
@@ -256,6 +270,17 @@ a:hover { color: var(--red); }
   gap: 1rem;
 }
 .footer-links a { margin-left: 1.25rem; }
+
+/* Chinese typography tweaks */
+html[lang="zh-CN"] .tagline { letter-spacing: 0.08em; }
+html[lang="zh-CN"] .logo { font-family: "Noto Serif SC", "Songti SC", "SimSun", var(--serif); }
+html[lang="zh-CN"] .lead h2,
+html[lang="zh-CN"] .card h3,
+html[lang="zh-CN"] .side-item h3,
+html[lang="zh-CN"] .article h1,
+html[lang="zh-CN"] .related h2 {
+  font-family: "Noto Serif SC", "Songti SC", "SimSun", var(--serif);
+}
 
 @media (max-width: 780px) {
   .lead { grid-template-columns: 1fr; }
