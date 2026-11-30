@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Daily Signal — News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span id="today" class="date"></span>
+        <nav class="topbar-links">
+          <a href="#">Subscribe</a>
+          <a href="#">Sign in</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="masthead container">
+      <h1 class="logo">The Daily Signal</h1>
+      <p class="tagline">Independent journalism, every day</p>
+    </div>
+
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a href="index.html" class="active">Home</a>
+        <a href="#" data-cat="World">World</a>
+        <a href="#" data-cat="Politics">Politics</a>
+        <a href="#" data-cat="Business">Business</a>
+        <a href="#" data-cat="Technology">Technology</a>
+        <a href="#" data-cat="Science">Science</a>
+        <a href="#" data-cat="Culture">Culture</a>
+        <a href="#" data-cat="Sports">Sports</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="lead" id="lead"></section>
+    <section class="filters" id="filters"></section>
+    <section class="grid" id="grid"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> The Daily Signal. Sample website for demonstration purposes.</p>
+      <nav class="footer-links">
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/articles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
